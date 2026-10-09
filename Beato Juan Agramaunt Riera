@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beato Juan Agramunt Riera</title>
+</head>
+<body>
+
+    <header>
+        <h1>Beato Juan Agramunt Riera</h1>
+        <p>Un ejemplo de fe, valentía y entrega a Dios</p>
+    </header>
+
+    <nav>
+        <a href="#biografia">Biografía</a> |
+        <a href="#vida">Vida religiosa</a> |
+        <a href="#legado">Legado</a>
+    </nav>
+
+    <main>
+        <section id="biografia">
+            <h2>Biografía</h2>
+            <p>
+                Juan Agramunt Riera nació en 1907 en Almazora,
+                España. Fue un sacerdote perteneciente a la Orden
+                de las Escuelas Pías.
+            </p>
+        </section>
+
+        <section id="vida">
+            <h2>Vida religiosa</h2>
+            <p>
+                Se dedicó a enseñar en diferentes colegios y a
+                transmitir su fe cristiana. Durante la Guerra Civil
+                Española fue perseguido por sus creencias religiosas.
+            </p>
+        </section>
+
+        <section id="legado">
+            <h2>Legado</h2>
+            <p>
+                Murió en 1936 y fue beatificado por el papa
+                Juan Pablo II el 1 de octubre de 1995.
+                Su vida es recordada como un ejemplo de fe y valentía.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trabajo sobre el Beato Juan Agramunt Riera</p>
+    </footer>
+
+</body>
+</html>
